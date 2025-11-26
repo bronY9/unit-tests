@@ -46,3 +46,18 @@
 - Квадрат: P = 4a
 - Прямоугольник: P = 2(a+b)
 - Треугольник: P = a+b+c
+
+#История
+- **f350441** (HEAD -> new_features_501536) changed comments and added documentation
+- **3c45f59** added some comments
+- **2f9061b** added commets
+- **2076309** была исправлена ошибка
+- **c50662a** был добавлен новый файл rectangle.py
+- **d078c8d** (origin/main, origin/HEAD, main) L-03: Docs added
+- **8ba9aeb** L-03: Circle and square added
+
+# Unit-тесты для геометрических фигур
+
+## Запуск тестов
+```bash
+python3 -m unittest test_shapes.py -v
